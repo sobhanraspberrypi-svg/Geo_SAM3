@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data / Rasters / Vectors
+data/
+*.tif
+*.tiff
+*.geotiff
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.gpkg
+*.geojson
+*.kml
+*.kmz
+
+# Images (user data)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+assets/user_outputs/
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+checkpoints/
+
+# API Keys & Secrets — NEVER commit these
+.env
+.env.*
+secrets.json
+*_key.txt
+hf_token*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Google Drive mount artefacts
+/content/
